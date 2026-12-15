@@ -1,0 +1,57 @@
+@keyframes skeleton-shimmer {
+    0%   { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
+
+.skeleton {
+    background: linear-gradient(
+        90deg,
+        var(--bg-tertiary) 25%,
+        var(--bg-hover) 50%,
+        var(--bg-tertiary) 75%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-shimmer 1.8s ease-in-out infinite;
+    border-radius: var(--radius-sm);
+}
+
+.skeleton-tile-hero {
+    grid-column: span 6;
+    grid-row: span 2;
+    min-height: 280px;
+}
+
+.skeleton-tile-metric {
+    grid-column: span 3;
+    min-height: 140px;
+}
+
+.skeleton-tile-chart {
+    grid-column: span 8;
+    grid-row: span 2;
+    min-height: 300px;
+}
+
+.skeleton-form .skeleton-label {
+    height: 14px;
+    width: 120px;
+    margin-bottom: var(--space-2);
+}
+
+.skeleton-form .skeleton-input {
+    height: 38px;
+    width: 100%;
+    margin-bottom: var(--space-4);
+}
+
+.skeleton-form .skeleton-table-row {
+    height: 44px;
+    width: 100%;
+    margin-bottom: var(--space-1);
+}
+
+.skeleton-document {
+    aspect-ratio: 8.5 / 11;
+    max-height: 80vh;
+    width: 100%;
+}

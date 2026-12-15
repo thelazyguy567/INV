@@ -1,0 +1,429 @@
+<!DOCTYPE html><html class="light" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-container-low": "#f7f3f2",
+                "secondary": "#5d5e60",
+                "outline": "#77767b",
+                "on-error-container": "#93000a",
+                "primary-container": "#1d1d1f",
+                "secondary-fixed": "#e2e2e4",
+                "on-secondary": "#ffffff",
+                "secondary-fixed-dim": "#c6c6c8",
+                "on-background": "#1c1b1b",
+                "on-tertiary": "#ffffff",
+                "error-container": "#ffdad6",
+                "surface-bright": "#fdf8f8",
+                "tertiary-container": "#1d1d20",
+                "surface-container-high": "#ebe7e7",
+                "on-tertiary-container": "#868588",
+                "on-surface": "#1c1b1b",
+                "on-secondary-fixed-variant": "#454749",
+                "on-error": "#ffffff",
+                "on-tertiary-fixed": "#1b1b1e",
+                "surface-dim": "#ddd9d9",
+                "primary-fixed": "#e4e2e4",
+                "inverse-surface": "#313030",
+                "on-surface-variant": "#46464a",
+                "secondary-container": "#dfdfe1",
+                "on-primary-fixed-variant": "#474649",
+                "on-primary": "#ffffff",
+                "tertiary": "#030305",
+                "on-secondary-fixed": "#1a1c1d",
+                "on-primary-fixed": "#1b1b1d",
+                "inverse-on-surface": "#f4f0ef",
+                "tertiary-fixed-dim": "#c7c6c9",
+                "on-secondary-container": "#616365",
+                "primary-fixed-dim": "#c8c6c8",
+                "surface-container-highest": "#e5e2e1",
+                "outline-variant": "#c7c6ca",
+                "surface-container": "#f1edec",
+                "primary": "#030304",
+                "surface-tint": "#5f5e60",
+                "on-primary-container": "#868587",
+                "error": "#ba1a1a",
+                "surface": "#fdf8f8",
+                "background": "#fdf8f8",
+                "on-tertiary-fixed-variant": "#464649",
+                "surface-variant": "#e5e2e1",
+                "inverse-primary": "#c8c6c8",
+                "tertiary-fixed": "#e4e2e5",
+                "surface-container-lowest": "#ffffff"
+        },
+        "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "gutter": "24px",
+                "margin-desktop": "40px",
+                "container-max": "1200px",
+                "margin-mobile": "20px",
+                "unit": "8px"
+        },
+        "fontFamily": {
+                "label-sm": [
+                        "Inter"
+                ],
+                "headline-lg": [
+                        "Inter"
+                ],
+                "body-lg": [
+                        "Inter"
+                ],
+                "display-lg": [
+                        "Inter"
+                ],
+                "body-md": [
+                        "Inter"
+                ],
+                "headline-md": [
+                        "Inter"
+                ],
+                "display-lg-mobile": [
+                        "Inter"
+                ]
+        },
+        "fontSize": {
+                "label-sm": [
+                        "12px",
+                        {
+                                "lineHeight": "1",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "500"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "body-lg": [
+                        "19px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-lg": [
+                        "56px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.5",
+                                "letterSpacing": "0",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-md": [
+                        "24px",
+                        {
+                                "lineHeight": "1.3",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "600"
+                        }
+                ],
+                "display-lg-mobile": [
+                        "40px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "700"
+                        }
+                ]
+        }
+},
+    },
+  }
+}catch(_e){}</script></head><body class="antialiased min-h-screen flex selection:bg-primary selection:text-on-primary font-body-md bg-background">
+<!-- Side Navigation -->
+<nav class="h-screen w-64 fixed left-0 top-0 bg-surface/90 backdrop-blur-xl border-r border-outline-variant/30 z-50">
+<div class="flex flex-col h-full py-8 px-6">
+<!-- Brand -->
+<div class="mb-10 px-2">
+<div class="flex items-center gap-3">
+<img alt="INV-INTEL Logo" class="h-8 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLvGKe2UzDA3h5Jers-SN03cmO2PrQU4W2M1eYty33HawcgTafvHHVpzDTOIZ0lEkGrZteB7rvAxHt_t66YVWLicnFxj6nfjV5JYNGWqq9SNES_vV7Xq1-F0SexJqcglLWFBfkaoq4_fJ1j4P007dqrSc0aWbSzHWe86_SJleJ4ZMhrw9EyPd2FjqR6_Nq1servGBuybB-oOnAYSXP1aMpIlgNZd-LeA55RVzFq3wJnG7WwSBoRU5EoqEKZh">
+</div>
+</div>
+<!-- CTA -->
+<button class="w-full bg-primary text-on-primary font-label-sm text-label-sm rounded-full py-3.5 px-4 mb-8 flex items-center justify-center gap-2 hover:bg-inverse-surface transition-all shadow-md shadow-primary/10">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;">add</span>
+            New Invoice
+        </button>
+<!-- Nav Links -->
+<ul class="flex flex-col gap-1 flex-grow">
+<li class="">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-on-secondary-fixed-variant hover:text-primary hover:bg-secondary-container/30 transition-all duration-300 font-label-sm text-label-sm" href="#">
+<span class="material-symbols-outlined text-[20px]" data-original-icon="dashboard">dashboard</span>
+                    Dashboard
+                </a>
+</li>
+<li class="">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-on-secondary-fixed-variant hover:text-primary hover:bg-secondary-container/30 transition-all duration-300 font-label-sm text-label-sm" href="#">
+<span class="material-symbols-outlined text-[20px]" data-original-icon="fact_check">fact_check</span>
+                    Verification
+                </a>
+</li>
+<li class="">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-primary font-bold bg-secondary-container/40 transition-all duration-300 font-label-sm text-label-sm" href="#">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &quot;FILL&quot; 1;" data-original-icon="upload_file">upload_file</span>
+                    Upload
+                </a>
+</li>
+<li class="">
+<a class="flex items-center gap-3 px-4 py-3 rounded-full text-on-secondary-fixed-variant hover:text-primary hover:bg-secondary-container/30 transition-all duration-300 font-label-sm text-label-sm" href="#">
+<span class="material-symbols-outlined text-[20px]">analytics</span>
+                    Analytics
+                </a>
+</li>
+</ul>
+<!-- User Minimal Profile -->
+<div class="mt-auto pt-6 border-t border-outline-variant/30 flex items-center gap-3 px-2">
+<div class="w-9 h-9 rounded-full bg-surface-container overflow-hidden ring-1 ring-outline-variant/20">
+<img alt="Admin User" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN40jtqaq_03lTsAUOSZxf7yID3Pbz6uWumE90YNjVoFdb3S4A_pTHNUUR4Jy7ET8J5H1hv41g-gxTQr_-m3paSOsFqCS60tPdZTH9XwQd_tR6uTbsHoN_LcEjinr8M-WAZBLWwon1k-vJxohnAHS13kUJ_cAHqiEmlf6mp7iqSlpgxeLAnmhJAf5SseFciNku07CTfWQpl0PlS6A0A7sa_8DnLtQut-ZFrWcaK8vUu4YQQM3jOEEcCg">
+</div>
+<div class="flex-grow">
+<p class="font-label-sm text-[12px] font-bold text-on-surface">Admin User</p>
+<p class="font-label-sm text-[10px] text-on-surface-variant">System Operator</p>
+</div>
+<button class="text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">more_vert</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Top Navigation -->
+<header class="fixed top-0 right-0 left-64 h-20 bg-surface/90 backdrop-blur-xl border-b border-outline-variant/30 z-40">
+<div class="flex items-center justify-between px-10 w-full max-w-container-max mx-auto h-full">
+<div class="flex items-center gap-4 w-1/2">
+<div class="relative w-full max-w-lg group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px] group-focus-within:text-primary transition-colors">search</span>
+<input class="w-full bg-surface-container-low border border-outline-variant/30 rounded-full py-2.5 pl-11 pr-4 font-body-md text-[14px] text-on-surface placeholder:text-on-surface-variant/60 focus:outline-none focus:ring-1 focus:ring-primary/30 transition-all" placeholder="Search invoices, vendors..." type="text">
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-primary transition-all relative">
+<span class="material-symbols-outlined">notifications</span>
+<span class="absolute top-2.5 right-2.5 w-2 h-2 bg-primary rounded-full border-2 border-surface"></span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 pt-20 w-full min-h-screen relative">
+<div class="px-10 py-12 max-w-container-max mx-auto relative z-10">
+<header class="mb-10">
+<nav class="flex items-center gap-2 text-on-surface-variant font-label-sm text-[12px] mb-4">
+<a class="hover:text-primary transition-colors" href="#">Documents</a>
+<span class="material-symbols-outlined text-[14px]">chevron_right</span>
+<span class="text-primary font-medium">Upload Pipeline</span>
+</nav>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-3">Upload Documents</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl leading-relaxed">
+                Seamlessly process your financial documents. Our system automatically identifies layouts and extracts line-item data with high precision.
+            </p>
+</header>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<!-- Left Column: Dropzone Area -->
+<div class="lg:col-span-7 xl:col-span-8">
+<div class="relative group h-[600px] w-full rounded-2xl border border-outline-variant/30 bg-surface-container-lowest flex flex-col items-center justify-center transition-all duration-500 overflow-hidden shadow-sm" id="dropzone">
+<div class="absolute inset-0 border-2 border-dashed border-outline-variant/30 rounded-2xl m-4 pointer-events-none group-hover:border-primary/30 transition-all"></div>
+<input accept=".pdf,.jpg,.jpeg,.png,.tiff" class="absolute inset-0 opacity-0 cursor-pointer z-20" id="fileInput" multiple="" type="file">
+<!-- Default State -->
+<div class="flex flex-col items-center justify-center text-center px-8 transition-transform duration-500 group-hover:scale-[1.02]" id="dropzoneContent">
+<div class="w-20 h-20 rounded-full bg-surface-container-low flex items-center justify-center mb-8 ring-8 ring-surface-container-low/50 group-hover:ring-primary/5 transition-all duration-500">
+<span class="material-symbols-outlined text-[36px] text-on-surface-variant group-hover:text-primary transition-colors">upload_file</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Drop files to start</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm mb-8">
+                            PDF, PNG, JPG, or TIFF up to 50MB. <br>
+<span class="text-primary/70">Multiple files are supported.</span>
+</p>
+<button class="text-primary font-label-sm text-[14px] hover:underline transition-all font-semibold">
+                            Choose Files
+                        </button>
+</div>
+<!-- File List State -->
+<div class="hidden absolute inset-0 bg-surface-container-lowest p-10 flex flex-col z-30" id="filePreview">
+<div class="flex items-center justify-between mb-8">
+<h4 class="font-headline-md text-headline-md text-primary">Selected Files</h4>
+<button class="text-error font-label-sm text-[12px] hover:underline" id="clearFiles">Remove all</button>
+</div>
+<div class="flex-grow overflow-y-auto space-y-3 pr-2 custom-scrollbar" id="fileList">
+<!-- Files added via JS -->
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/30 flex justify-between items-center">
+<p class="text-on-surface-variant font-label-sm text-[12px]" id="fileCount">0 files selected</p>
+<span class="text-primary/70 font-label-sm text-[12px]">Ready for extraction</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Settings Panel -->
+<div class="lg:col-span-5 xl:col-span-4 flex flex-col gap-8">
+<!-- Settings Container -->
+<div class="bg-surface-container-lowest rounded-2xl border border-outline-variant/30 shadow-sm overflow-hidden">
+<!-- Engine Selection Section -->
+<div class="p-6 border-b border-outline-variant/20">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-[20px]">psychology</span>
+<h3 class="font-label-sm text-[12px] font-bold text-primary uppercase tracking-[0.1em]">Extraction Engine</h3>
+</div>
+<div class="space-y-3">
+<label class="relative block cursor-pointer group">
+<input checked="" class="sr-only radio-peer" name="ocr_engine" type="radio" value="paddle">
+<div class="engine-card w-full p-5 rounded-xl border border-outline-variant/20 bg-surface-container-lowest hover:border-primary/30 transition-all duration-300">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-body-md text-[14px] font-bold text-primary">PaddleOCR</span>
+<span class="px-2 py-0.5 rounded-md bg-secondary-container/50 text-[10px] font-bold text-on-surface-variant uppercase tracking-wide">Default</span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant leading-relaxed">
+                                                Fast processing for clean layouts.
+                                            </p>
+</div>
+<div class="radio-indicator w-5 h-5 rounded-full border border-outline-variant/60 flex items-center justify-center transition-all mt-0.5">
+<div class="radio-inner w-2.5 h-2.5 rounded-full bg-primary scale-0 transition-transform duration-200"></div>
+</div>
+</div>
+</div>
+</label>
+<label class="relative block cursor-pointer group">
+<input class="sr-only radio-peer" name="ocr_engine" type="radio" value="glm">
+<div class="engine-card w-full p-5 rounded-xl border border-outline-variant/20 bg-surface-container-lowest hover:border-primary/30 transition-all duration-300">
+<div class="flex items-start justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-body-md text-[14px] font-bold text-primary">GLM-OCR</span>
+<span class="px-2 py-0.5 rounded-md bg-primary text-[10px] font-bold text-on-primary uppercase tracking-wide flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &quot;FILL&quot; 1;">auto_awesome</span>
+                                                    Premium
+                                                </span>
+</div>
+<p class="font-body-md text-[13px] text-on-surface-variant leading-relaxed">
+                                                Complex tables &amp; handwriting.
+                                            </p>
+</div>
+<div class="radio-indicator w-5 h-5 rounded-full border border-outline-variant/60 flex items-center justify-center transition-all mt-0.5">
+<div class="radio-inner w-2.5 h-2.5 rounded-full bg-primary scale-0 transition-transform duration-200"></div>
+</div>
+</div>
+</div>
+</label>
+</div>
+</div>
+<!-- Processing Options Section -->
+<div class="p-6">
+<div class="flex items-center gap-3 mb-6">
+<span class="material-symbols-outlined text-primary text-[20px]">tune</span>
+<h3 class="font-label-sm text-[12px] font-bold text-primary uppercase tracking-[0.1em]">Processing Options</h3>
+</div>
+<div class="space-y-4">
+<label class="flex items-start gap-4 cursor-pointer group">
+<div class="mt-0.5 relative">
+<input checked="" class="w-5 h-5 rounded text-primary border-outline-variant/60 focus:ring-primary/20 ring-offset-0 transition-all" type="checkbox">
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-[14px] font-medium text-on-surface group-hover:text-primary transition-colors">Auto-rotate Documents</span>
+<span class="font-body-md text-[13px] text-on-surface-variant">Orientation correction.</span>
+</div>
+</label>
+<label class="flex items-start gap-4 cursor-pointer group">
+<div class="mt-0.5 relative">
+<input checked="" class="w-5 h-5 rounded text-primary border-outline-variant/60 focus:ring-primary/20 ring-offset-0 transition-all" type="checkbox">
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-[14px] font-medium text-on-surface group-hover:text-primary transition-colors">Line-item Extraction</span>
+<span class="font-body-md text-[13px] text-on-surface-variant">Deep row-level mapping.</span>
+</div>
+</label>
+<label class="flex items-start gap-4 cursor-pointer group">
+<div class="mt-0.5 relative">
+<input class="w-5 h-5 rounded text-primary border-outline-variant/60 focus:ring-primary/20 ring-offset-0 transition-all" type="checkbox">
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-[14px] font-medium text-on-surface group-hover:text-primary transition-colors">Manual Review</span>
+<span class="font-body-md text-[13px] text-on-surface-variant">Queue for human verification.</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Footer Action Bar -->
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary text-on-primary font-label-sm text-[14px] font-bold rounded-full py-4 px-6 hover:bg-inverse-surface transition-all flex justify-center items-center gap-2 shadow-lg hover:shadow-xl shadow-primary/20 group">
+                        Begin Processing
+                        <span class="material-symbols-outlined text-[20px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<button class="w-full text-on-surface-variant/80 font-label-sm text-[13px] font-medium py-3 rounded-full hover:text-on-surface hover:bg-surface-container-low transition-all">
+                        Cancel Upload
+                    </button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<script class="">
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('fileInput');
+    const dropzoneContent = document.getElementById('dropzoneContent');
+    const filePreview = document.getElementById('filePreview');
+    const fileList = document.getElementById('fileList');
+    const fileCountText = document.getElementById('fileCount');
+    const clearFilesBtn = document.getElementById('clearFiles');
+
+    // Drag and drop events
+    ['dragenter', 'dragover'].forEach(eventName => {
+        dropzone.addEventListener(eventName, (e) => {
+            e.preventDefault();
+        });
+    });
+
+    ['dragleave', 'drop'].forEach(eventName => {
+        dropzone.addEventListener(eventName, (e) => {
+            e.preventDefault();
+        });
+    });
+
+    fileInput.addEventListener('change', handleFiles);
+    clearFilesBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        fileInput.value = '';
+        updateUI([]);
+    });
+
+    function handleFiles(e) {
+        const files = Array.from(e.target.files);
+        updateUI(files);
+    }
+
+    function updateUI(files) {
+        if (files.length > 0) {
+            dropzoneContent.classList.add('hidden');
+            filePreview.classList.remove('hidden');
+            fileList.innerHTML = '';
+            
+            files.forEach(file => {
+                const row = document.createElement('div');
+                row.className = 'flex items-center gap-4 p-4 rounded-xl bg-surface-container-low/40 border border-outline-variant/20';
+                
+                const icon = file.type.includes('pdf') ? 'picture_as_pdf' : 'image';
+                const size = (file.size / 1024 / 1024).toFixed(2);
+                
+                row.innerHTML = `
+                    <div class="w-10 h-10</script></body></html>

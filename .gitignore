@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Logs and outputs
+*.log
+test_output.txt
+
+# Machine Learning models & binaries (files > 100MB rejected by GitHub)
+models/*.gguf
+models/glm-ocr/
+llama_bin/
+
+# Uploads / user generated data
+uploads/*
+!uploads/.gitkeep
+data/.jwt_secret
+data/*.db
+data/*.db-*
+
+# OS / IDEs
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

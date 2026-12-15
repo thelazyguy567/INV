@@ -1,0 +1,34 @@
+:focus-visible {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-sm);
+}
+
+@media (prefers-contrast: high) {
+    :root {
+        --surface-glass-border: rgba(255, 255, 255, 0.5);
+        --text-secondary: #c8d6e5;
+    }
+    .bbox { stroke-width: 3; }
+    .confidence-badge { font-weight: 800; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+    .bento-tile:hover { transform: none; }
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}

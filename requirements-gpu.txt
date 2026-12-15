@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# GPU / CUDA acceleration extras.
+#
+# Install these IN ADDITION to requirements.txt to enable GPU acceleration on a
+# machine with an NVIDIA CUDA GPU. Everything degrades cleanly to CPU if these
+# are absent, so this file is optional.
+#
+#   pip install -r requirements.txt
+#   pip install -r requirements-gpu.txt
+#
+# NOTE on CUDA versions: install the torch/paddle build that matches your CUDA
+# runtime. The pins below target CUDA 12.x, the most common current setup. For a
+# different CUDA version see:
+#   * torch:  https://pytorch.org/get-started/locally/
+#   * paddle: https://www.paddlepaddle.org.cn/install/quick
+# ─────────────────────────────────────────────────────────────────────────────
+
+# --- GLM-OCR vision model (transformers + CUDA torch) ---
+# torch with CUDA 12.x wheels. If this resolves to a CPU build, install explicitly:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+torch>=2.2.0
+transformers>=5.3.0
+huggingface_hub>=0.24.0
+accelerate>=0.30.0          # device_map="auto" / efficient GPU loading
+safetensors>=0.4.0
+
+# --- PaddleOCR on GPU ---
+# The CPU 'paddlepaddle' in requirements.txt IGNORES the GPU flag. To actually
+# use CUDA for PaddleOCR you must replace it with the GPU build:
+#   pip uninstall paddlepaddle
+#   pip install paddlepaddle-gpu
+# (left commented so it does not silently conflict with the CPU pin.)
+# paddlepaddle-gpu>=2.6.0
+
+# --- Learned super-resolution for low-res images ---
+# cv2.dnn_superres lives in opencv-contrib. requirements.txt uses the headless
+# base package; install the contrib build to enable FSRCNN super-resolution
+# (falls back to Lanczos interpolation if absent).
+opencv-contrib-python-headless>=4.8.0.74
+
+# --- llama.cpp GPU ---
+# No pip dependency: the CUDA llama.cpp server binary + CUDA runtime DLLs are
+# downloaded automatically at runtime when a GPU is detected (see
+# app/services/llama_extractor.py). Nothing to install here.
